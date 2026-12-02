@@ -1,0 +1,21 @@
+Lx: 512
+Ly: 512
+J: -1
+D: 0.09
+Kx: 0
+Ky: 0
+Kz: 0.013
+Hx: 0
+Hy: 0
+Hz: 0
+DMI: bulk
+ALPHA: 0.01
+BETA: 0.01
+vx: 0.05
+vy: 0
+TSTART: 0
+TSTEPS: 20
+TSTEPSIZE: 1
+DT: 0.01
+BOUNDARY: p
+DESCRIPTION: Initially resting, stable Skyrmion driven by spin polarized current in x direction.

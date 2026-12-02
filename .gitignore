@@ -1,0 +1,14 @@
+# Python & uv
+__pycache__/
+*.py[cod]
+.venv/
+.uv/
+
+# Generated plots & OS junk
+plots/
+.DS_Store
+Thumbs.db
+
+# Sessions: keep only the example session (adjust filename to your actual file!)
+sessions/*
+!sessions/session_example.md

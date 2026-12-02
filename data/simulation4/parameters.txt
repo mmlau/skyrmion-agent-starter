@@ -1,0 +1,19 @@
+Lx: 64
+Ly: 64
+J: 1
+D: 0
+Kx: 0
+Ky: 0
+Kz: 0
+Hx: 0
+Hy: 0
+Hz: 0.02
+DMI: bulk
+ALPHA: 0.01
+BETA: 0.01
+TSTART: 0
+TSTEPS: 7
+TSTEPSIZE: 1
+DT: 0.01
+BOUNDARY: c
+DESCRIPTION: Decay of a formerly stable skyrmion after switching off the DMI.
