@@ -11,4 +11,4 @@ Thumbs.db
 
 # Sessions: keep only the example session (adjust filename to your actual file!)
 sessions/*
-!sessions/session_example.md
+!sessions/example_session.md

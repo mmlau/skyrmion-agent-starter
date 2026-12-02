@@ -31,7 +31,7 @@ A small, local **Agentic AI** starter project in Python built to explore tool ca
 │       ├── parameters.txt
 │       └── <binary_files>
 ├── plots/                    # Plots saved via plot_step (created on demand)
-└── sessions/                 # Saved Markdown chat/tool logs (includes a sample session)
+└── sessions/                 # Saved Markdown chat/tool logs (includes an example session)
 ```
 
 ---
